@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>더힘찬인테리어필름 · 주거·상업공간 인테리어필름 전문 시공</title>
+  <meta name="description" content="주거·상업공간 인테리어필름 전문 시공. 싱크대·문틀·샷시부터 매장 파사드와 오피스까지, 꼼꼼한 밑작업과 모서리 마감까지 책임지고 시공합니다. 견적 문의 010-5694-0683." />
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://kdydtjd0123-ui.github.io/himchan-film/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="더힘찬인테리어필름" />
+  <meta property="og:title" content="더힘찬인테리어필름 · 인테리어필름 전문 시공" />
+  <meta property="og:description" content="교체 없이도 새 공간처럼. 싱크대·문틀·샷시부터 매장 파사드와 오피스까지 실제 시공 사진과 함께 확인하세요." />
+  <meta property="og:url" content="https://kdydtjd0123-ui.github.io/himchan-film/" />
+  <meta property="og:image" content="https://kdydtjd0123-ui.github.io/himchan-film/images/door-after.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1b19'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='25' font-weight='700' fill='%23f6f5f1' text-anchor='middle'%3EHC%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #f6f5f1;
+      --surface: #ffffff;
+      --surface-soft: #efede7;
+      --ink: #1b1b19;
+      --ink-muted: #65635d;
+      --line: rgba(27, 27, 25, 0.11);
+      --accent: #8c6d46;
+      --accent-ink: #ffffff;
+      --accent-soft: rgba(140, 109, 70, 0.12);
+      --shadow: 0 10px 30px rgba(27, 27, 25, 0.06);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141413;
+        --surface: #1d1d1b;
+        --surface-soft: #262522;
+        --ink: #f3f1ec;
+        --ink-muted: #a6a298;
+        --line: rgba(243, 241, 236, 0.12);
+        --accent: #c5a375;
+        --accent-ink: #141413;
+        --accent-soft: rgba(197, 163, 117, 0.15);
+        --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      padding-bottom: calc(84px + env(safe-area-inset-bottom));
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--ink);
+      color: var(--bg);
+      display: grid;
+      place-items: center;
+      font-family: "Bodoni Moda", "Hahmlet", serif;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 24px;
+      font-size: 14px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 768px) {
+      .nav-links {
+        display: flex;
+      }
+      body {
+        padding-bottom: 40px;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      padding: 36px 0 32px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        padding: 64px 0 48px;
+      }
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 40px;
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .hero-desc {
+      margin: 0 0 24px;
+      font-size: 15px;
+      color: var(--ink-muted);
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: var(--ink);
+      color: var(--bg);
+      font-weight: 600;
+      font-size: 15px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      font-weight: 600;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    /* Swatch Card in Hero */
+    .swatch-showcase {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .swatch-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
+    }
+
+    .swatch-fan {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .swatch {
+      border-radius: 12px;
+      padding: 12px 10px;
+      min-height: 112px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      border: 1px solid var(--line);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .swatch span {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .swatch.s1 {
+      background: linear-gradient(155deg, #f9f8f5, #e8e5dc);
+      color: #2b2926;
+    }
+    .swatch.s2 {
+      background: linear-gradient(155deg, #cbb395, #a98b67);
+      color: #ffffff;
+    }
+    .swatch.s3 {
+      background: linear-gradient(155deg, #777975, #555754);
+      color: #ffffff;
+    }
+    .swatch.s4 {
+      background: linear-gradient(155deg, #3c342e, #241f1b);
+      color: #f3efe9;
+    }
+
+    .swatch-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+    }
+
+    .swatch-stats strong {
+      display: block;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .swatch-stats small {
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 36px 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 22px;
+    }
+
+    .section-kicker {
+      font-family: "Bodoni Moda", "Hahmlet", serif;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(22px, 3.6vw, 30px);
+      letter-spacing: -0.025em;
+      font-weight: 800;
+    }
+
+    .section-head p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Services */
+    .service-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .service-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .service-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .service-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .service-card h3 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .service-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      padding: 6px 11px;
+      border-radius: 8px;
+      background: var(--surface-soft);
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .pillars {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .pillars {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .pillar {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+
+    .pillar strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .pillar span {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* Portfolio */
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 680px) {
+      .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .portfolio-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .pf-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pf-card:active {
+      transform: scale(0.99);
+    }
+
+    .pf-visual {
+      height: 180px;
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      padding: 14px;
+      border-bottom: 1px solid var(--line);
+      overflow: hidden;
+    }
+
+    .pf-visual img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .featured-ba {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 18px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .featured-ba {
+        grid-template-columns: 1.1fr 0.9fr;
+        padding: 22px;
+      }
+    }
+
+    .ba-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .ba-frame {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      border: 1px solid var(--line);
+      background: var(--surface-soft);
+    }
+
+    .ba-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ba-label {
+      position: absolute;
+      left: 8px;
+      bottom: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(20, 20, 19, 0.78);
+      color: #ffffff;
+    }
+
+    .modal-gallery {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 0 4px;
+      margin-bottom: 10px;
+    }
+
+    .modal-thumb {
+      flex: 0 0 auto;
+      width: 64px;
+      cursor: pointer;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid transparent;
+      background: var(--surface-soft);
+      padding: 0;
+    }
+
+    .modal-thumb.active {
+      border-color: var(--accent);
+    }
+
+    .modal-thumb img {
+      width: 100%;
+      height: 54px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .modal-thumb span {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 4px;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .pf-badge {
+      position: relative;
+      z-index: 2;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(20, 20, 19, 0.72);
+      color: #ffffff;
+      backdrop-filter: blur(6px);
+    }
+
+    .pf-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .pf-body h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .pf-body p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .pf-meta {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Quote Form */
+    .quote-wrap {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .quote-wrap {
+        grid-template-columns: 1.15fr 0.85fr;
+        padding: 32px;
+      }
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .seg-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .seg-btn, .part-btn {
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .seg-btn.active, .part-btn.active {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .part-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+    }
+
+    textarea {
+      min-height: 82px;
+      resize: vertical;
+    }
+
+    .contact-panel {
+      background: var(--surface-soft);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .contact-panel h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+    }
+
+    .contact-number {
+      font-family: "JetBrains Mono", "Pretendard", monospace;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+      margin: 8px 0;
+      display: block;
+    }
+
+    .preview-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 13px;
+      white-space: pre-line;
+      color: var(--ink-muted);
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
+    .status-toast {
+      margin-top: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      min-height: 20px;
+    }
+
+    /* Footer & Sticky Mobile Bar */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 26px 0;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--surface) 94%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--line);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 768px) {
+      .sticky-bar {
+        display: none;
+      }
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(0, 0, 0, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 460px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .modal-body {
+      padding: 20px;
+    }
+
+    .modal-body h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .modal-body p {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">HC</span>
+        <span class="brand-name">더힘찬인테리어필름</span>
+      </a>
+      <nav class="nav-links" aria-label="주요 메뉴">
+        <a href="#services">시공 소개</a>
+        <a href="#portfolio">포트폴리오</a>
+        <a href="#quote">견적 문의</a>
+      </nav>
+      <a href="tel:01056940683" class="header-cta">📞 010-5694-0683</a>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">주거공간 · 상업공간 인테리어필름 전문</div>
+          <h1>공간의 결을 바꾸는<br /><em>정밀한 한 겹의 완성도</em></h1>
+          <p class="hero-desc">
+            교체 없이도 새 공간처럼. 싱크대·문틀·샷시부터 매장 파사드와 오피스까지,
+            숙련된 기술자가 모서리 마감 하나까지 책임지고 시공합니다.
+          </p>
+          <div class="hero-actions">
+            <a href="#quote" class="btn-primary">무료 견적 문의하기</a>
+            <a href="tel:01056940683" class="btn-secondary">바로 전화 상담</a>
+          </div>
+        </div>
+
+        <div class="swatch-showcase" aria-label="인테리어필름 컬러 샘플 및 강점">
+          <div class="swatch-head">
+            <span>MATERIAL PALETTE</span>
+            <span>친환경 정품 필름 사용</span>
+          </div>
+          <div class="swatch-fan">
+            <div class="swatch s1"><span>매트<br />화이트</span></div>
+            <div class="swatch s2"><span>내추럴<br />오크</span></div>
+            <div class="swatch s3"><span>스톤<br />그레이</span></div>
+            <div class="swatch s4"><span>딥<br />월넛</span></div>
+          </div>
+          <div class="swatch-stats">
+            <div>
+              <strong>주거·상업</strong>
+              <small>맞춤 시공</small>
+            </div>
+            <div>
+              <strong>밑작업</strong>
+              <small>샌딩·퍼티 정석</small>
+            </div>
+            <div>
+              <strong>책임 A/S</strong>
+              <small>들뜸·마감 보장</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="section-head">
+        <span class="section-kicker">Services</span>
+        <h2>시공 소개</h2>
+        <p>공간의 용도와 기존 자재 상태에 맞춰 가장 오래가는 공법으로 시공합니다.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-tag">RESIDENTIAL</span>
+          </div>
+          <h3>주거공간 시공</h3>
+          <p>입주 전 리폼부터 거주 중 부분 시공까지, 생활 동선을 고려해 깔끔하고 빠르게 마감합니다.</p>
+          <div class="chip-list">
+            <span class="chip">싱크대 · 주방 상하부장</span>
+            <span class="chip">방문 · 문틀 · 중문</span>
+            <span class="chip">샷시 · 창틀</span>
+            <span class="chip">붙박이장 · 신발장</span>
+            <span class="chip">몰딩 · 걸레받이</span>
+            <span class="chip">아트월 · 현관문</span>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-tag">COMMERCIAL</span>
+          </div>
+          <h3>상업공간 시공</h3>
+          <p>오픈 일정에 맞춘 야간·단기 시공도 가능하며, 내구성과 브랜드 톤에 어울리는 질감을 제안합니다.</p>
+          <div class="chip-list">
+            <span class="chip">카페 · 매장 카운터</span>
+            <span class="chip">파사드 · 출입문 프레임</span>
+            <span class="chip">오피스 파티션 · 도어</span>
+            <span class="chip">쇼룸 벽면 · 집기류</span>
+            <span class="chip">엘리베이터 · 복도 마감</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="pillars">
+        <div class="pillar">
+          <strong>01. 꼼꼼한 기초 밑작업</strong>
+          <span>단차·요철 퍼티 작업과 샌딩, 프라이머 도포를 생략하지 않아 접착력이 오래 유지됩니다.</span>
+        </div>
+        <div class="pillar">
+          <strong>02. 깔끔한 코너·이음매</strong>
+          <span>열풍 성형과 정밀 컷팅으로 모서리 들뜸 없이 도장 같은 일체감을 만듭니다.</span>
+        </div>
+        <div class="pillar">
+          <strong>03. 투명한 견적과 일정 준수</strong>
+          <span>시공 부위와 자재 등급을 먼저 설명드리고, 약속된 날짜에 맞춰 마무리합니다.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+      <div class="section-head">
+        <span class="section-kicker">Portfolio</span>
+        <h2>시공 포트폴리오</h2>
+        <p>카드를 누르면 밑작업부터 마감까지 실제 시공 과정을 자세히 볼 수 있습니다.</p>
+      </div>
+
+      <div class="featured-ba">
+        <div class="ba-pair">
+          <div class="ba-frame">
+            <img src="images/door-before.jpg" alt="현관문 시공 전 모습" />
+            <span class="ba-label">BEFORE</span>
+          </div>
+          <div class="ba-frame">
+            <img src="images/door-after.jpg" alt="세이지 그린 현관문 시공 완료" />
+            <span class="ba-label">AFTER</span>
+          </div>
+        </div>
+        <div>
+          <span class="service-tag" style="display:inline-block; margin-bottom:10px;">실제 시공 사례 · 현관문 리폼</span>
+          <h3 style="margin:0 0 8px; font-size:20px; font-weight:800; letter-spacing:-0.02em;">노후 현관문 보수 및 세이지 그린 래핑</h3>
+          <p style="margin:0 0 14px; font-size:14px; color:var(--ink-muted);">
+            기존 도어락·우유구멍·외경 타공 부위를 메쉬망과 퍼티로 평탄화 보수하고, 전체 샌딩·프라이머 밑작업 후 세이지 그린 무광 필름으로 빈틈없이 마감했습니다.
+          </p>
+          <button type="button" class="btn-secondary" id="openDoorGalleryBtn" style="padding:10px 16px; font-size:13px;">공정별 사진 8장 보기</button>
+        </div>
+      </div>
+
+      <div class="filter-row" role="tablist" aria-label="포트폴리오 분류">
+        <button class="filter-btn active" data-filter="all" type="button">전체</button>
+        <button class="filter-btn" data-filter="residential" type="button">주거공간</button>
+        <button class="filter-btn" data-filter="commercial" type="button">상업공간</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </section>
+
+    <!-- Quote -->
+    <section id="quote">
+      <div class="section-head">
+        <span class="section-kicker">Estimate & Contact</span>
+        <h2>간편 견적 문의</h2>
+        <p>시공할 공간과 부위를 체크하시면 바로 상담하실 수 있게 내용을 정리해 드립니다.</p>
+      </div>
+
+      <div class="quote-wrap">
+        <div>
+          <div class="field">
+            <label>공간 유형</label>
+            <div class="seg-group">
+              <button type="button" class="seg-btn active" data-space="주거공간">주거공간</button>
+              <button type="button" class="seg-btn" data-space="상업공간">상업공간</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>시공 희망 부위 (여러 개 선택 가능)</label>
+            <div class="part-grid" id="partGrid">
+              <button type="button" class="part-btn active" data-part="싱크대·주방">싱크대·주방</button>
+              <button type="button" class="part-btn" data-part="문·문틀">문·문틀</button>
+              <button type="button" class="part-btn" data-part="샷시·창틀">샷시·창틀</button>
+              <button type="button" class="part-btn" data-part="붙박이장·신발장">붙박이장·신발장</button>
+              <button type="button" class="part-btn" data-part="아트월·몰딩">아트월·몰딩</button>
+              <button type="button" class="part-btn" data-part="매장 카운터·집기">매장 카운터·집기</button>
+              <button type="button" class="part-btn" data-part="파티션·벽면">파티션·벽면</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="areaInput">지역 및 평수 / 규모</label>
+            <input id="areaInput" type="text" placeholder="예: 서울 마포구 · 32평 아파트 / 15평 카페" />
+          </div>
+
+          <div class="field">
+            <label for="noteInput">희망 일정 또는 요청사항</label>
+            <textarea id="noteInput" placeholder="예: 다음 주 평일 시공 희망, 화이트 톤으로 깔끔하게 바꾸고 싶어요."></textarea>
+          </div>
+        </div>
+
+        <div class="contact-panel">
+          <div>
+            <h3>더힘찬인테리어필름</h3>
+            <p style="margin:0; font-size:13px; color:var(--ink-muted);">
+              현장 사진이나 도면을 문자로 보내주시면 더 정확한 견적을 안내해 드립니다.
+            </p>
+            <a href="tel:01056940683" class="contact-number">010-5694-0683</a>
+            <div class="preview-box" id="quotePreview"></div>
+            <div class="status-toast" id="copyStatus" aria-live="polite"></div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <a href="sms:01056940683" class="btn-primary" id="smsQuoteBtn">📩 문자로 견적 내용 보내기</a>
+            <a href="tel:01056940683" class="btn-secondary">📞 전화로 바로 상담하기</a>
+            <button type="button" class="btn-secondary" id="copyQuoteBtn">문의 내용 복사하기</button>
+            <p style="margin:0; font-size:12px; color:var(--ink-muted); line-height:1.5;">
+              문자 버튼을 누르면 위 문의 내용이 문자 앱에 그대로 채워집니다. 내용을 확인하고 전송만 눌러 주세요.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px;">
+      <span><strong>더힘찬인테리어필름</strong> · 주거공간 · 상업공간 인테리어필름 전문 시공</span>
+      <span>문의 010-5694-0683</span>
+    </div>
+  </footer>
+
+  <div class="sticky-bar">
+    <a href="tel:01056940683" class="btn-secondary" style="padding:11px 12px; font-size:14px;">📞 전화 상담</a>
+    <a href="#quote" class="btn-primary" style="padding:11px 12px; font-size:14px;">간편 견적 문의</a>
+  </div>
+
+  <!-- Portfolio Detail Modal -->
+  <div class="modal-backdrop" id="pfModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="pf-visual" id="modalVisual" style="height:240px;">
+        <img id="modalMainImg" alt="" style="display:none;" />
+        <span class="pf-badge" id="modalBadge"></span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-gallery" id="modalGallery" style="display:none;"></div>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <div class="preview-box" id="modalMeta" style="margin-bottom:16px;"></div>
+        <div style="display:flex; gap:10px;">
+          <button type="button" class="btn-secondary" id="closeModalBtn" style="flex:1;">닫기</button>
+          <a href="#quote" class="btn-primary" id="modalQuoteBtn" style="flex:1;">이 스타일로 문의</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const portfolioItems = [
+      {
+        id: "pf1",
+        category: "residential",
+        categoryLabel: "주거공간 · 실제 시공",
+        title: "현관문 타공 보수 · 세이지 그린 올리폼",
+        desc: "우유구멍과 기존 도어락 타공 부위를 메쉬망·퍼티로 보수하고, 프레임까지 샌딩 후 세이지 그린 무광 필름으로 일체감 있게 마감했습니다.",
+        film: "세이지 그린 무광 · 방염 인증",
+        duration: "현장 보수 + 래핑 마감",
+        image: "images/door-after.jpg",
+        gradient: "linear-gradient(135deg, #98ab9b 0%, #6f8272 100%)",
+        gallery: [
+          { src: "images/door-after.jpg", label: "완료(내부)" },
+          { src: "images/door-after-ext.jpg", label: "완료(외부)" },
+          { src: "images/door-after-detail.jpg", label: "마감 디테일" },
+          { src: "images/door-before.jpg", label: "시공 전(내부)" },
+          { src: "images/door-before-ext.jpg", label: "시공 전(외부)" },
+          { src: "images/door-sanding.jpg", label: "샌딩 밑작업" },
+          { src: "images/door-mesh.jpg", label: "메쉬망 보수" },
+          { src: "images/door-putty.jpg", label: "퍼티 평탄화" }
+        ]
+      },
+      {
+        id: "pf2",
+        category: "commercial",
+        categoryLabel: "상업공간 · 실제 시공",
+        title: "에어비앤비 목공 아트월 · 우드 필름",
+        desc: "합판 이음새 퍼티·프라이머·샌딩 밑작업 후 내추럴 우드그레인 필름으로 래핑하고, 매립 선반과 콘센트 주변까지 들뜸 없이 마감했습니다.",
+        film: "내추럴 우드그레인 · 방염 인증",
+        duration: "목공 밑작업 + 래핑",
+        image: "images/airbnb-after.jpg",
+        gradient: "linear-gradient(135deg, #8b7355 0%, #5c4934 100%)",
+        gallery: [
+          { src: "images/airbnb-after.jpg", label: "조명 점등 완료" },
+          { src: "images/airbnb-detail.jpg", label: "매립 선반 마감" },
+          { src: "images/airbnb-wrap.jpg", label: "우드 필름 래핑" },
+          { src: "images/airbnb-before.jpg", label: "목공 시공 전" },
+          { src: "images/airbnb-putty.jpg", label: "이음새 퍼티" },
+          { src: "images/airbnb-primer.jpg", label: "프라이머 도포" },
+          { src: "images/airbnb-sanding.jpg", label: "샌딩 연마" }
+        ]
+      },
+      {
+        id: "pf3",
+        category: "commercial",
+        categoryLabel: "상업공간 · 실제 시공",
+        title: "상가 샷시 프레임 · 출입문 우드 필름",
+        desc: "어두운 네이비 알루미늄 샷시와 유리 출입문 프레임을 내후성 티크 우드 필름으로 래핑해 베이커리 매장에 어울리는 따뜻한 외관을 완성했습니다.",
+        film: "외부용 내후성 티크 우드 필름",
+        duration: "전면 창호 + 출입문 시공",
+        image: "images/shop-after-night.jpg",
+        gradient: "linear-gradient(135deg, #8f6038 0%, #5a3a20 100%)",
+        gallery: [
+          { src: "images/shop-after-night.jpg", label: "야간 외관 완료" },
+          { src: "images/shop-after-win.jpg", label: "전면 샷시 완료" },
+          { src: "images/shop-after-door.jpg", label: "출입문 내부" },
+          { src: "images/shop-before-win.jpg", label: "전면 시공 전" },
+          { src: "images/shop-before-door.jpg", label: "출입문 시공 전" },
+          { src: "images/shop-process-wrap.jpg", label: "우드 필름 래핑" },
+          { src: "images/shop-process-door.jpg", label: "도어 프레임 작업" }
+        ]
+      },
+      {
+        id: "pf4",
+        category: "commercial",
+        categoryLabel: "상업공간 · 실제 시공",
+        title: "사무실 양개 방화문 · 매트 블랙 필름",
+        desc: "노후된 우드 시트와 기존 도어락 타공 부위를 보강판·메쉬망·퍼티로 평탄화한 뒤, 방염 매트 블랙 필름으로 양면 모두 깔끔하게 마감했습니다.",
+        film: "매트 블랙 · 방염 인증 필름",
+        duration: "타공 보수 + 양면 래핑",
+        image: "images/office-after-ext.jpg",
+        gradient: "linear-gradient(135deg, #2d3033 0%, #17191b 100%)",
+        gallery: [
+          { src: "images/office-after-ext.jpg", label: "외부 완료" },
+          { src: "images/office-after-int.jpg", label: "내부 완료" },
+          { src: "images/office-before-ext.jpg", label: "외부 시공 전" },
+          { src: "images/office-before-int.jpg", label: "내부 시공 전" },
+          { src: "images/office-patch.jpg", label: "타공 보강판" },
+          { src: "images/office-putty.jpg", label: "메쉬망·퍼티" }
+        ]
+      },
+      {
+        id: "pf5",
+        category: "residential",
+        categoryLabel: "주거공간 · 실제 시공",
+        title: "오피스텔 전체 올화이트 인테리어 필름",
+        desc: "전면 샷시·현관문·방문·몰딩·슬라이딩 붙박이장까지 집 전체를 LX Z:IN 클린 화이트 필름으로 통일해 한층 넓고 환한 공간으로 바꿨습니다.",
+        film: "LX Z:IN 클린 화이트 · 방염 인증",
+        duration: "세대 전체 시공",
+        image: "images/op-after-door.jpg",
+        gradient: "linear-gradient(135deg, #f1efe9 0%, #dcd9d0 100%)",
+        gallery: [
+          { src: "images/op-after-door.jpg", label: "샷시·도어 완료" },
+          { src: "images/op-after-win.jpg", label: "전면 창호 완료" },
+          { src: "images/op-after-closet.jpg", label: "붙박이장 완료" },
+          { src: "images/op-after-detail.jpg", label: "창틀 디테일" },
+          { src: "images/op-after-entry.jpg", label: "현관문 완료" },
+          { src: "images/op-before-win.jpg", label: "창호 시공 전" },
+          { src: "images/op-before-door.jpg", label: "도어 시공 전" },
+          { src: "images/op-before-closet.jpg", label: "붙박이장 전" }
+        ]
+      }
+    ];
+
+    const grid = document.getElementById("portfolioGrid");
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const modal = document.getElementById("pfModal");
+    const modalVisual = document.getElementById("modalVisual");
+    const modalMainImg = document.getElementById("modalMainImg");
+    const modalGallery = document.getElementById("modalGallery");
+    const modalBadge = document.getElementById("modalBadge");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalDesc = document.getElementById("modalDesc");
+    const modalMeta = document.getElementById("modalMeta");
+
+    function renderPortfolio(filter) {
+      const list = filter === "all"
+        ? portfolioItems
+        : portfolioItems.filter((item) => item.category === filter);
+
+      grid.innerHTML = list.map((item) => `
+        <article class="pf-card" data-id="${item.id}" tabindex="0">
+          <div class="pf-visual" style="background: ${item.gradient};">
+            ${item.image ? `<img src="${item.image}" alt="${item.title}" />` : ""}
+            <span class="pf-badge">${item.categoryLabel}</span>
+          </div>
+          <div class="pf-body">
+            <h3>${item.title}</h3>
+            <p>${item.desc}</p>
+            <span class="pf-meta">${item.film} · ${item.duration}</span>
+          </div>
+        </article>
+      `).join("");
+
+      grid.querySelectorAll(".pf-card").forEach((card) => {
+        card.addEventListener("click", () => openModal(card.dataset.id));
+      });
+    }
+
+    function openModal(id) {
+      const item = portfolioItems.find((x) => x.id === id);
+      if (!item) return;
+      modalVisual.style.background = item.gradient;
+      modalBadge.textContent = item.categoryLabel;
+      modalTitle.textContent = item.title;
+      modalDesc.textContent = item.desc;
+      modalMeta.textContent = `적용 필름: ${item.film}\n작업 일정: ${item.duration}`;
+
+      if (item.gallery && item.gallery.length) {
+        modalMainImg.src = item.gallery[0].src;
+        modalMainImg.alt = item.gallery[0].label;
+        modalMainImg.style.display = "block";
+        modalGallery.style.display = "flex";
+        modalGallery.innerHTML = item.gallery.map((g, idx) => `
+          <button type="button" class="modal-thumb ${idx === 0 ? "active" : ""}" data-src="${g.src}" data-label="${g.label}">
+            <img src="${g.src}" alt="${g.label}" />
+            <span>${g.label}</span>
+          </button>
+        `).join("");
+        modalGallery.querySelectorAll(".modal-thumb").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            modalGallery.querySelectorAll(".modal-thumb").forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            modalMainImg.src = btn.dataset.src;
+            modalMainImg.alt = btn.dataset.label;
+          });
+        });
+      } else {
+        modalMainImg.style.display = "none";
+        modalGallery.style.display = "none";
+        modalGallery.innerHTML = "";
+      }
+
+      modal.classList.add("open");
+    }
+
+    document.getElementById("openDoorGalleryBtn").addEventListener("click", () => openModal("pf1"));
+
+    document.getElementById("closeModalBtn").addEventListener("click", () => {
+      modal.classList.remove("open");
+    });
+
+    document.getElementById("modalQuoteBtn").addEventListener("click", () => {
+      modal.classList.remove("open");
+    });
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) modal.classList.remove("open");
+    });
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderPortfolio(btn.dataset.filter);
+      });
+    });
+
+    renderPortfolio("all");
+
+    // Quote builder
+    let selectedSpace = "주거공간";
+    const selectedParts = new Set(["싱크대·주방"]);
+    const areaInput = document.getElementById("areaInput");
+    const noteInput = document.getElementById("noteInput");
+    const quotePreview = document.getElementById("quotePreview");
+    const copyStatus = document.getElementById("copyStatus");
+
+    function updatePreview() {
+      const parts = selectedParts.size ? Array.from(selectedParts).join(", ") : "미선택";
+      const area = areaInput.value.trim() || "미입력";
+      const note = noteInput.value.trim() || "없음";
+      quotePreview.textContent =
+        `[더힘찬인테리어필름 견적 문의]\n` +
+        `• 공간 유형: ${selectedSpace}\n` +
+        `• 시공 부위: ${parts}\n` +
+        `• 지역/규모: ${area}\n` +
+        `• 요청사항: ${note}`;
+    }
+
+    document.querySelectorAll(".seg-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".seg-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedSpace = btn.dataset.space;
+        updatePreview();
+      });
+    });
+
+    document.querySelectorAll(".part-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const part = btn.dataset.part;
+        if (selectedParts.has(part)) {
+          selectedParts.delete(part);
+          btn.classList.remove("active");
+        } else {
+          selectedParts.add(part);
+          btn.classList.add("active");
+        }
+        updatePreview();
+      });
+    });
+
+    areaInput.addEventListener("input", updatePreview);
+    noteInput.addEventListener("input", updatePreview);
+    updatePreview();
+    refreshSmsLink();
+
+    // 문자(SMS) 본문 연결 · 복사 (공개 웹 브라우저용)
+    function smsSeparator() {
+      const ua = navigator.userAgent || "";
+      const isIOS = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && "ontouchend" in document);
+      return isIOS ? "&" : "?";
+    }
+
+    function refreshSmsLink() {
+      const btn = document.getElementById("smsQuoteBtn");
+      if (!btn) return;
+      btn.href =
+        "sms:01056940683" + smsSeparator() + "body=" + encodeURIComponent(quotePreview.textContent);
+    }
+
+    let statusTimer = null;
+    function flashStatus(message) {
+      copyStatus.textContent = message;
+      if (statusTimer) clearTimeout(statusTimer);
+      statusTimer = setTimeout(() => {
+        copyStatus.textContent = "";
+      }, 7000);
+    }
+
+    document.getElementById("smsQuoteBtn").addEventListener("click", () => {
+      refreshSmsLink();
+      flashStatus("문자 앱이 열리면 전송만 눌러 주세요. 열리지 않으면 '문의 내용 복사하기'로 복사해 붙여넣어 주세요.");
+    });
+
+    document.getElementById("copyQuoteBtn").addEventListener("click", async () => {
+      const text = quotePreview.textContent;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.top = "-1000px";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+        }
+        flashStatus("문의 내용이 복사됐어요. 문자 앱에서 붙여넣어 보내주세요.");
+      } catch (err) {
+        const range = document.createRange();
+        range.selectNodeContents(quotePreview);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        flashStatus("복사가 안 되면 위 내용을 길게 눌러 직접 복사해 주세요.");
+      }
+    });
+
+    refreshSmsLink();
+  </script>
+</body>
+</html>
